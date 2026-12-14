@@ -1,5 +1,5 @@
 # NutriPlano
-Um aplicativo para nutricionistas realizarem dietas 
+Um aplicativo para nutricionistas realizarem as dietas de seus clientes.
 
 <p align="center">
   <img src="logo atualizada FULL.png" width="150" alt="Logo do projeto">
